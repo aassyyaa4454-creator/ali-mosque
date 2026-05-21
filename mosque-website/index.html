@@ -1,0 +1,179 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسجد علي بن أبي طالب | الموقع الرسمي</title>
+    <!-- أيقونة الموقع -->
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w2wt5kzpgq");
+</script>
+
+</head>
+<body class="home-luxury">
+
+    <!-- طبقة التغطية (Overlay) - يجب أن تكون في البداية -->
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+    <!-- القائمة الجانبية (Sidebar) -->
+    <nav class="sidebar" id="sidebar">
+        <i class="fa-solid fa-xmark close-btn" id="close-btn"></i>
+        <ul>
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> الرئيسية</a></li>
+            <li><a href="announcements.html"><i class="fa-solid fa-bullhorn"></i> لوحة الإعلانات</a></li>
+            <li><a href="media.html"><i class="fa-solid fa-book-quran"></i> القرآن والصوتيات</a></li>
+            <li><a href="madrassah.html"><i class="fa-solid fa-graduation-cap"></i> مدرسة تحفيظ القرآن</a></li>
+            <li><a href="rehab.html"><i class="fa-solid fa-award"></i> مركز التأهيل القرآني</a></li>
+            <li><a href="activities.html"><i class="fa-solid fa-images"></i> نشاطات المسجد</a></li>
+            <li><a href="donations.html"><i class="fa-solid fa-hand-holding-dollar"></i> دعم المسجد</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-phone"></i> تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <!-- الهيدر (تم رفع الـ Z-index ليعمل الزر) -->
+    <header class="main-header">
+        <div class="logo-container">
+            <img src="assets/images/logo.png" alt="شعار المسجد">
+            <h1>مسجد علي بن أبي طالب</h1>
+        </div>
+        <button class="menu-btn" id="menu-btn" style="z-index: 1002;">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- واجهة الترحيب (Hero) -->
+    <section class="hero-pro">
+        <div class="hero-content reveal">
+            <img src="assets/images/logo.png" alt="Logo" class="hero-logo-large">
+            <h2 class="gradient-text">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</h2>
+            <h1>الموقع الرسمي لمسجد علي بن أبي طالب</h1>
+            <p>اليمن - عدن - خورمكسر - الأحمدي</p>
+            <div class="hero-btns">
+                <a href="donations.html" class="btn-gold"><i class="fa-solid fa-hand-holding-heart"></i> دعم المسجد</a>
+                <a href="media.html" class="btn-outline"><i class="fa-solid fa-book-quran"></i> المكتبة القرآنية</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- شريط التاريخ (Floating Pill) -->
+    <div class="date-bar reveal">
+        <div class="date-item">
+            <i class="fa-solid fa-calendar-days"></i>
+            <span id="hijri-date">...</span>
+        </div>
+        <div class="date-separator"></div>
+        <div class="date-item">
+            <i class="fa-regular fa-calendar"></i>
+            <span id="gregorian-date"></span>
+        </div>
+    </div>
+
+    <!-- مواقيت الصلاة (تصميم الجواهر) -->
+    <section class="prayer-section-pro reveal">
+        <h3 class="section-title-gold">مواقيت الصلاة اليوم</h3>
+        <div class="prayer-grid-pro">
+            <div class="prayer-card-v3" id="card-fajr">
+                <div class="prayer-icon"><i class="fa-solid fa-cloud-moon"></i></div>
+                <h4>الفجر</h4>
+                <span id="fajr">--:--</span>
+            </div>
+            <div class="prayer-card-v3" id="card-sunrise">
+                <div class="prayer-icon"><i class="fa-solid fa-sun"></i></div>
+                <h4>الشروق</h4>
+                <span id="sunrise">--:--</span>
+            </div>
+            <div class="prayer-card-v3" id="card-dhuhr">
+                <div class="prayer-icon"><i class="fa-solid fa-sun-plant-wilt"></i></div>
+                <h4>الظهر</h4>
+                <span id="dhuhr">--:--</span>
+            </div>
+            <div class="prayer-card-v3" id="card-asr">
+                <div class="prayer-icon"><i class="fa-solid fa-cloud-sun"></i></div>
+                <h4>العصر</h4>
+                <span id="asr">--:--</span>
+            </div>
+            <div class="prayer-card-v3" id="card-maghrib">
+                <div class="prayer-icon"><i class="fa-solid fa-moon"></i></div>
+                <h4>المغرب</h4>
+                <span id="maghrib">--:--</span>
+            </div>
+            <div class="prayer-card-v3" id="card-isha">
+                <div class="prayer-icon"><i class="fa-solid fa-star-and-crescent"></i></div>
+                <h4>العشاء</h4>
+                <span id="isha">--:--</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- الروابط السريعة -->
+    <section class="quick-links reveal">
+        <div class="links-grid">
+            <a href="madrassah.html" class="link-item">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>مدرسة التحفيظ</span>
+            </a>
+            <a href="rehab.html" class="link-item">
+                <i class="fa-solid fa-award"></i>
+                <span>مركز التأهيل</span>
+            </a>
+            <a href="announcements.html" class="link-item">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>الإعلانات</span>
+            </a>
+            <a href="activities.html" class="link-item">
+                <i class="fa-solid fa-images"></i>
+                <span>الأنشطة</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+        <div class="footer-logo">
+        <!-- إضافة الشعار هنا -->
+        <img src="assets/images/logo.png" alt="شعار المسجد" class="footer-img-logo">
+    
+        <div class="footer-text">
+        <h3>مسجد علي بن أبي طالب</h3>
+        <p>اليمن - عدن - خورمكسر - الأحمدي</p>
+    </div>
+</div>            <div class="social-links">
+                <a href="https://www.facebook.com/share/1DRZUzscU7/"><i class="fa-brands fa-facebook"></i></a>
+                <a href="tel:+967774823304"><i class="fa-solid fa-phone"></i></a>
+                <a href="https://youtube.com/channel/UCLsNEEBUOSXDTZqPp6FspTw?si=CrQdi_jAtqg7E_aM"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.instagram.com/masjid.ali.aden/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@user4527709594842?_r=1&_t=ZS-951nmsBc7uc"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://whatsapp.com/channel/0029Vb7v4dgBlHpdLtnF2x2F" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+    <div class="copyright">
+        <p>جميع الحقوق محفوظة لمسجد علي بن أبي طالب © 2026</p>
+    </div>
+    
+    <!-- حقوق منصة زوايا -->
+    <div class="zawaya-rights">
+        <span>إنشاء وتصميم منصة زوايا للتسويق والإعلان</span>
+        <a href="https://www.facebook.com/zawaia360" target="_blank" class="zawaya-link">
+            <img src="assets/images/zawaia.jpeg" alt="منصة زوايا">
+        </a>
+    </div>
+</div>
+    </footer>
+
+
+    <button id="backToTop" class="back-to-top"><i class="fa-solid fa-chevron-up"></i></button>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
